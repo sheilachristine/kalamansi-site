@@ -3,7 +3,9 @@
     "apps": [],
     "details": [
       {
-        "appIDs": ["P42H54CGU6.com.sheila.kalamansi"],
+        "appIDs": [
+          "P42H54CGU6.com.sheila.kalamansi"
+        ],
         "components": [
           {
             "/": "/kitchen/*",
@@ -13,10 +15,6 @@
           {
             "/": "/invite/*",
             "comment": "Matches invite links"
-          },
-          {
-            "/": "/recipe-save/*",
-            "comment": "Matches recipe bookmark save links"
           },
           {
             "/": "/reset-password",
