@@ -2,12 +2,12 @@
 const pageTitle = "Privacy policy · Kalamansi";
 const pageDescription = "Kalamansi is a private notebook for your household. This page explains what we collect and how you stay in control of it.";
 const contactEmail = "heysheila@gmail.com";
-const lastUpdated = "Last updated December 9, 2026";
+const lastUpdated = "Last updated December 11, 2026";
 
 const sections = [
   {
     label: "What we collect",
-    body: "Account details (name, email), the meals, recipes, and photos you log, and household membership. If you use Friends, also your handle, the kitchens you follow or ask to follow, the cheers and comments you leave, and the recipes you send and the notes that go with them. We don't collect location, contacts, or browsing history.",
+    body: "Account details (name, email), the meals, recipes, and photos you log, and household membership. If you use Friends, also your handle, the kitchens your household follows or asks to follow, the cheers and comments you leave, and the recipes you send and the notes that go with them. We don't collect location, contacts, or browsing history.",
   },
   {
     label: "How we use it",
@@ -15,15 +15,19 @@ const sections = [
   },
   {
     label: "Who can see it",
-    body: "Your recipes, cooking log, notes, photos, grocery lists, and transcripts are private to your household. If you use Friends, the people you approve can see some of it, as described below. Nothing is published publicly: there are no public kitchen or recipe pages, and nobody can see your kitchen without an account and an approved follow. Voice transcripts and grocery lists are never shared.",
+    body: "Your recipes, cooking log, notes, photos, grocery lists, and transcripts are private to your household. If you use Friends, the kitchens you approve can see some of it, as described below. Nothing is published publicly: there are no public kitchen or recipe pages, and nobody can see your kitchen without an account and an approved follow. Voice transcripts and grocery lists are never shared.",
   },
   {
     label: "Following a kitchen",
-    body: "You follow a kitchen by its handle, and someone in that household approves you. Any member of the household can approve or decline a request, and remove or block a follower at any time. A declined request looks the same as a pending one to the person who sent it. You can unfollow at any time.",
+    body: "Kitchens follow kitchens. When anyone in your household asks to follow a kitchen by its handle, they ask for your whole household, and once someone in that kitchen approves, everyone in your household can see it. A request shows the kitchen you asked the names of the adults in your household who have an account. Waiting requests are shared: anyone in your household can see and cancel them, and a household can have at most 20 waiting at once. Any member of a household can approve or decline a request, and remove or block a following kitchen at any time. Blocking a kitchen blocks that household and each person in it who has an account. A declined request looks the same as a pending one to the household that sent it. Anyone in your household can unfollow a kitchen at any time. That ends the follow for everyone in your household, and deletes everyone's cheers and comments on that kitchen.",
+  },
+  {
+    label: "People who join later",
+    body: "A follow is between two households, not two people. When you approve a kitchen, everyone in that household can see your kitchen, including anyone who joins it later, without a new request. In the same way, someone who joins your household sees the kitchens it follows, and your followers see their name once they set a handle. Your kitchen in the app shows who is in each household that follows you now. Someone removed from a household stops seeing what it follows.",
   },
   {
     label: "What followers see",
-    body: "Approved followers see your kitchen's name and the people who cook there. They see the last eight weeks of what you cooked, with your notes and photos, unless you hide a dish. They see plans only when you share them, and your keepers, unless you hide one. Restaurant meals and takeout orders are never shown. Store-bought food you eat at home can be. Followers can cheer and comment on what they see. Only your household sees who cheered, each follower's comments are a private thread with your household, and both are deleted when the follow ends. Deleted comments are hidden from everyone but kept, in case of a report, until the follow ends or the dish or plan is deleted. A comment that was reported is kept with its report.",
+    body: "Approved followers see your kitchen's name and the people who cook there. They see the last eight weeks of what you cooked, with your notes and photos, unless you hide a dish. They see plans only when you share them, and your keepers, unless you hide one. Restaurant meals and takeout orders are never shown. Store-bought food you eat at home can be. Followers can cheer and comment on what they see. Only your household sees who cheered, and each follower's comments are a private thread between that person and your household: others in their household don't see it. When a follow ends, all cheers and comments from that household on your kitchen are deleted. Deleted comments are hidden from everyone but kept, in case of a report, until the follow ends or the dish or plan is deleted. A comment that was reported is kept with its report.",
   },
   {
     label: "Recipes you share",
@@ -31,11 +35,11 @@ const sections = [
   },
   {
     label: "Copies and credits",
-    body: "A recipe someone saves from your kitchen becomes a copy in theirs. A copy saved from your keepers or feed credits your kitchen by its name, or by the names and handles of the people who cook there if you haven't named it. A copy saved from a recipe you sent reads \"From [your kitchen] · originally from [the source]\", such as the website, or the cookbook and its author. A copy never shares its steps with its own kitchen's followers, and it can't be marked as their own recipe. The one exception is a recipe from a website you sent them: once saved, it's theirs like any web recipe they imported, still credited to you and the site. Someone who sees a copy but doesn't follow you sees the recipe's name, its ingredients, and the credit, but not the steps. They can ask to follow you, and if they saved it while waiting, it becomes the full recipe once you approve them. A copy stays in the other kitchen if you later change or delete your recipe, or the follow ends.",
+    body: "A recipe someone saves from your kitchen becomes a copy in theirs. A copy saved from your keepers or feed credits your kitchen by its name, or by the names and handles of the people who cook there if you haven't named it. A copy saved from a recipe you sent reads \"From [your kitchen] · originally from [the source]\", such as the website, or the cookbook and its author. A copy never shares its steps with its own kitchen's followers, and it can't be marked as their own recipe. The one exception is a recipe from a website you sent them: once saved, it's theirs like any web recipe they imported, still credited to you and the site. Someone who sees a copy but doesn't follow you sees the recipe's name, its ingredients, and the credit, but not the steps. They can ask to follow you, and if they saved it while waiting, it becomes the full recipe once you approve their kitchen. A copy stays in the other kitchen if you later change or delete your recipe, or the follow ends.",
   },
   {
     label: "Sending a recipe to someone",
-    body: "You can send a recipe to one person at a time, and only to someone who follows your kitchen. They get the full recipe with its steps, whatever its source, credited to you and to where it came from. Your pinned notes on it and the note you write when you send it come along too. Only their household sees those notes, never their followers. Photos don't travel with a send. Once they save a recipe from a website, they can send it on like any of their own. Your own recipes, typed recipes, cookbook recipes, and recipes from subscription sites stay with them: if they send one on, the next person sees the name, ingredients, and credit, but not the steps. If they follow you, they see your own and typed recipes in full. To be fair to authors, your kitchen can send one person at most 3 recipes from the same cookbook, or the same subscription site, in a month. If you withdraw a send, it disappears from their list, but a copy they already saved stays, with your note. If they stop following you, or you remove or block them, anything you sent that they haven't saved goes away. Sending doesn't change anything for your followers: what they see and what they can save work as described above.",
+    body: "You can send a recipe to one person at a time, and only to someone with an account in a kitchen that follows yours. They get the full recipe with its steps, whatever its source, credited to you and to where it came from. Your pinned notes on it and the note you write when you send it come along too. Only their household sees those notes, never their followers. Photos don't travel with a send. Once they save a recipe from a website, they can send it on like any of their own. Your own recipes, typed recipes, cookbook recipes, and recipes from subscription sites stay with them: if they send one on, the next person sees the name, ingredients, and credit, but not the steps. If they follow you, they see your own and typed recipes in full. To be fair to authors, your kitchen can send one person at most 3 recipes from the same cookbook, or the same subscription site, in a month. If you withdraw a send, it disappears from their list, but a copy they already saved stays, with your note. If their kitchen stops following yours, or you remove or block it, anything you sent that they haven't saved goes away. Sending doesn't change anything for your followers: what they see and what they can save work as described above.",
   },
 ];
 ---
